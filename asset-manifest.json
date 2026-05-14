@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/geekfoods/static/css/main.e6c13ad2.css",
+    "main.js": "/geekfoods/static/js/main.e03e974e.js",
+    "static/js/453.8d105272.chunk.js": "/geekfoods/static/js/453.8d105272.chunk.js",
+    "index.html": "/geekfoods/index.html",
+    "main.e6c13ad2.css.map": "/geekfoods/static/css/main.e6c13ad2.css.map",
+    "main.e03e974e.js.map": "/geekfoods/static/js/main.e03e974e.js.map",
+    "453.8d105272.chunk.js.map": "/geekfoods/static/js/453.8d105272.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.e03e974e.js"
+  ]
+}
